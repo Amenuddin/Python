@@ -51,4 +51,9 @@ while j<5:
         for y in veg:
             print(x, y)
 
-            
+
+    for i in range(10):
+        print(i)
+        i+=1
+
+    
